@@ -1,0 +1,310 @@
+<?xml version="1.0" encoding="utf-8"?>
+<bwLanguageFrame xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" textdirection="ltr">
+  <stringTables>
+    <string_table name="pxabnsnfns00011100101">
+      <string id="action">Action</string>
+      <string id="shortcut">Raccourci</string>
+      <string id="shortcuthelp">Afficher la liste des raccourcis clavier</string>
+      <string id="keyboardshortcuts">Raccourcis clavier</string>
+      <string id="background_audio_shortcut">Activer / Désactiver le fond sonore</string>
+      <string id="acctext_shortcut">Activer / Désactiver la fonction Texte accessible</string>
+      <string id="togglezoom">Activer / Désactiver le zoom pour remplir l'écran</string>
+      <string id="enable_keyboardshortcuts">Activer les raccourcis clavier</string>
+      <string id="closedcaptions_shortcut">Activer / Désactiver les sous-titres</string>
+      <string id="previous_shortcut">Précédent</string>
+      <string id="fullscreen_shortcut">Activer / Désactiver le mode plein écran</string>
+      <string id="submit_shortcut">Valider</string>
+      <string id="shift_key">Maj</string>
+      <string id="playpause_shortcut">Lire / Mettre en pause</string>
+      <string id="next_shortcut">Suivant</string>
+      <string id="mute_shortcut">Couper / Remettre le son</string>
+      <string id="alt_key">Alt</string>
+      <string id="ctrl_key">Ctrl</string>
+      <string id="replay_shortcut">Rejouer</string>
+      <string id="prev">PRÉC</string>
+      <string id="continueresponsive">Continuer</string>
+      <string id="submit">VALIDER</string>
+      <string id="next">SUIVANT</string>
+      <string id="clear">Effacer la recherche</string>
+      <string id="filter">Filtre</string>
+      <string id="search_results">Résultats de la recherche</string>
+      <string id="search_in">Rechercher dans:</string>
+      <string id="search">Recherche :</string>
+      <string id="slide_text_chk">Slide Texte</string>
+      <string id="transcript_chk">Commentaires</string>
+      <string id="continue">Continuer</string>
+      <string id="comma_key">Virgule</string>
+      <string id="keyboardshortcuts_lower">Raccourcis clavier</string>
+      <string id="background_audio">Fond sonore</string>
+      <string id="zoom_to_fit">Utiliser le zoom du navigateur</string>
+      <string id="accessible_text">Fonction Texte accessible</string>
+      <string id="modern_video_settings_close">Fermer les paramètres de la vidéo</string>
+      <string id="modern_video_playback_settings">Paramètres de lecture de la vidéo</string>
+      <string id="acc_modern_video_volume">volume de la vidéo</string>
+      <string id="acc_modern_video_fullscreen">vidéo en plein écran</string>
+      <string id="modern_video_normal_speed">Normal</string>
+      <string id="acc_modern_video_playback_speed">vitesse de lecture</string>
+      <string id="modern_video_playback_speed_title">Vitesse de lecture</string>
+      <string id="modern_video_captions_label">Sous-titres</string>
+      <string id="acc_modern_video_settings">paramètres de la vidéo</string>
+      <string id="acc_modern_video_captions">sous-titres de la vidéo</string>
+      <string id="acc_modern_video_pip">Image dans l'image</string>
+      <string id="acc_modern_video_pause">mettre la vidéo en pause</string>
+      <string id="acc_modern_video_play">lire la vidéo</string>
+      <string id="acc_modern_video_mute">couper le son de la vidéo</string>
+      <string id="modern_video_captions_on">Afficher</string>
+      <string id="modern_video_captions_off">Masquer</string>
+      <string id="terms">Conditions</string>
+      <string id="glossary">Glossaire </string>
+      <string id="progress_hour">heure</string>
+      <string id="progress_hours">heures</string>
+      <string id="progress_minutes">minutes</string>
+      <string id="progress_seconds">secondes</string>
+      <string id="three_image_audio">audio</string>
+      <string id="three_image_interaction_prev">précédent</string>
+      <string id="three_image_interaction_next">suivant</string>
+      <string id="three_image_camera_right">caméra déplacée vers la droite</string>
+      <string id="three_image_camera_left">caméra déplacée vers la gauche</string>
+      <string id="three_image_camera_down">caméra déplacée vers le bas</string>
+      <string id="three_image_camera_up">caméra déplacée vers le haut</string>
+      <string id="three_image_tooltip">info-bulle</string>
+      <string id="acc_three_image_step_count_of_total">étape %count% sur %total%</string>
+      <string id="three_image_label">étiquette</string>
+      <string id="three_image_interaction">interaction de l'image 360°</string>
+      <string id="acc_three_image_count_of_total_items_visited">%count% sur %total% éléments visités</string>
+      <string id="acc_three_image_count_of_total_item_visited">%count% sur %total% élément visité</string>
+      <string id="three_image_marker">marqueur</string>
+      <string id="three_image_pause_audio">mettre en pause l'audio</string>
+      <string id="three_image_pause_video">mettre en pause la vidéo</string>
+      <string id="three_image_progress_audio">progression</string>
+      <string id="three_image_progress_video">progression</string>
+      <string id="three_image_hotspot">zone de clic</string>
+      <string id="three_image_play_audio">lancer l'audio</string>
+      <string id="three_image_play_video">lancer la vidéo</string>
+      <string id="three_image_interaction_free">mode navigation libre</string>
+      <string id="three_image_interaction_guided">mode visite guidée</string>
+      <string id="three_image_video">vidéo</string>
+      <string id="three_image_video_volume">volume de la vidéo</string>
+      <string id="progress_minute">minute</string>
+      <string id="progress_second">seconde</string>
+      <string id="three_image_instructions">Utiliser les touches W (vers le haut), A (à gauche), S (vers le bas) et D (à droite) pour se déplacer dans l'image à 360 degrés. Appuyer sur la touche Tab pour passer aux marqueurs interactifs et aux zones de clic.</string>
+      <string id="three_image_count_of_total">%count% sur %total%</string>
+      <string id="three_image_total_items">%total% éléments</string>
+      <string id="three_image_total_item">%total% élément</string>
+      <string id="three_image_count_of_total_visited">%count% sur %total% visités</string>
+      <string id="acc_settings">Paramètres</string>
+      <string id="acc_previous_visual">Précédent (Ctrl+Alt+,)</string>
+      <string id="search_toggle">Rechercher</string>
+      <string id="acc_cc_show">Afficher les sous-titres (Ctrl+Alt+C)</string>
+      <string id="acc_cc_hide">Masquer les sous-titres (Ctrl+Alt+C)</string>
+      <string id="acc_submit">Valider (Ctrl+Alt+S)</string>
+      <string id="acc_pause">Pause (Ctrl+Alt+P)</string>
+      <string id="acc_enter_fullscreen">Activer le mode plein écran (Ctrl+Alt+F)</string>
+      <string id="acc_unmute">Remettre le son (Ctrl+Alt+M)</string>
+      <string id="acc_play">Lecture (Ctrl+Alt+P)</string>
+      <string id="acc_exit_fullscreen">Désactiver le mode plein écran (Ctrl+Alt+F)</string>
+      <string id="acc_next_visual">Suivant (Ctrl+Alt+.)</string>
+      <string id="acc_mute">Couper le son (Ctrl+Alt+M)</string>
+      <string id="acc_playback_speed">Vitesse de lecture</string>
+      <string id="acc_replay">Rejouer (Ctrl+Alt+R)</string>
+      <string id="acc_ordinal_fourth">quatrième</string>
+      <string id="acc_ordinal_tenth">dixième</string>
+      <string id="acc_select_an_option">Sélectionnez une option</string>
+      <string id="acc_ordinal_ninth">neuvième</string>
+      <string id="acc_ordinal_eighth">huitième</string>
+      <string id="acc_ordinal_first">premier</string>
+      <string id="acc_ordinal_fifth">cinquième</string>
+      <string id="acc_search_result_status">%count% résultat trouvé pour %term%</string>
+      <string id="acc_ordinal_second">deuxième</string>
+      <string id="acc_ordinal_seventh">septième</string>
+      <string id="acc_ordinal_sixth">sixième</string>
+      <string id="acc_ordinal_third">troisième</string>
+      <string id="acc_played">%time% joué</string>
+      <string id="acc_slide_progress">progression dans la diapositive</string>
+      <string id="close">Fermer</string>
+      <string id="desktop_start">Commencer le module</string>
+      <string id="mobile_start">Commencer le module</string>
+      <string id="acc_previous">Précédent (Ctrl+Alt+Virgule)</string>
+      <string id="acc_next">Suivant (Ctrl+Alt+Point)</string>
+      <string id="acc_search_input">recherche</string>
+      <string id="acc_locked">verrouillé</string>
+      <string id="acc_visited">visité</string>
+      <string id="acc_correct_choice">%answer% (choix correct)</string>
+      <string id="outline_container">Menu</string>
+      <string id="sidebar_toggle">Ouvrir / fermer le menu latéral</string>
+      <string id="acc_search_results_status">%count% résultats trouvés pour %term%</string>
+      <string id="acc_skipnavigation">Revenir sur la diapositive</string>
+      <string id="outline">Menu</string>
+      <string id="transcript">Commentaires</string>
+      <string id="disabled_orientation">Faites pivoter votre appareil</string>
+      <string id="period_key">Point</string>
+      <string id="question_mark_key">Point d'interrogation</string>
+      <string id="resume">Reprendre</string>
+      <string id="restart">Redémarrer</string>
+      <string id="resources">Ressources</string>
+      <string id="closed_captions">Sous-titres</string>
+      <string id="video_transcript_mobile_label">Transcription</string>
+      <string id="transcript_auto_scroll">Défilement automatique</string>
+      <string id="acc_modern_video_transcript">Transcriptions</string>
+      <string id="acc_window_resize">Redimernsionner la fenêtre</string>
+      <string id="acc_window_close">Fermer</string>
+      <string id="acc_video_transcript_list">Transcription</string>
+      <string id="acc_window_move">Déplacer la fenêtre</string>
+      <string id="acc_window_options">Options</string>
+      <string id="transcript_show_timestamp">Afficher le minutage</string>
+      <string id="video_transcript_resume_autoscroll">Reprendre le défilement automatique</string>
+      <string id="video_transcript_select_track">Sélectionner une piste</string>
+      <string id="video_transcript_title">Transcription</string>
+      <string id="playback_speed_title">Vitesse du lecteur</string>
+      <string id="playback_speed_normal">Normale</string>
+      <string id="streaming_video_local_playback_learn_more">En savoir plus</string>
+      <string id="streaming_video_local_playback_republish">Pour regarder cette vidéo, utilisez la fonction de prévisualisation de Storyline 360, téléchargez votre module publié sur un serveur, publiez votre module sur Review 360 ou passez en qualité vidéo statique.</string>
+      <string id="streaming_video_local_playback_title">La vidéo en streaming n'est pas disponible pour la lecture en local.</string>
+      <string id="invalid_prompt_button">OK</string>
+      <string id="invalid_prompt_message">Vous devez répondre à la question avant de valider.</string>
+      <string id="invalid_prompt_title">Réponse non valide</string>
+      <string id="print_prompt_button">OK</string>
+      <string id="print_prompt_title">Entrez votre nom</string>
+      <string id="print_prompt_message">Entrez votre nom dans le champ ci-dessous :</string>
+      <string id="timer_prompt_button">OK</string>
+      <string id="timer_prompt_title">Limite de temps dépassée</string>
+      <string id="timer_prompt_message">Vous avez atteint la limite de temps définie pour le quiz. Appuyez sur « OK » pour continuer.</string>
+    </string_table>
+  </stringTables>
+  <nav_data>
+    <outline>
+      <links>
+        <slidelink slideid="_player.61weMNy1uHl" displaytext="Formation pour enseignants invités" expand="true" type="slide" translationId="6ZupyCFRbFY">
+          <links>
+            <slidelink slideid="_player.61weMNy1uHl.5nKJpiHz81Q" displaytext="Cours « Guide de réussite pour les enseignantes invitées »" expand="false" type="slide" translationId="6gjnrHjI8JO" />
+            <slidelink slideid="_player.61weMNy1uHl.5oKxpxVxcQ9" displaytext="Pourquoi suivre ce cours ?" expand="false" type="slide" translationId="6fis7aHLXRl" />
+            <slidelink slideid="_player.61weMNy1uHl.6TulalPTsNN" displaytext="Objectifs d&amp;apos;apprentissage" expand="false" type="slide" translationId="5oB8grQ6YBu" />
+            <slidelink slideid="_player.61weMNy1uHl.6H2pSbvElDP" displaytext="Plan du cours" expand="false" type="slide" translationId="6DqQCQDhbFA" />
+            <slidelink slideid="_player.61weMNy1uHl.6JpnOhX1XWf" displaytext="Module 1" expand="false" type="slide" translationId="5qRUks0rVSm" />
+            <slidelink slideid="_player.61weMNy1uHl.67CGeZcxvgk" displaytext="Module 1 : Introduction 1" expand="false" type="slide" translationId="6PFIzIydv7E" />
+            <slidelink slideid="_player.61weMNy1uHl.6R3BHjBLrex" displaytext="Module 1 : Types d&amp;apos;écoles" expand="false" type="slide" translationId="5ZgwpHmUIrw" />
+            <slidelink slideid="_player.61weMNy1uHl.6OtOiQpKY72" displaytext="Module 1 : Comment les écoles sont-elles organisées ? Sélectionnez le rôle" expand="false" type="slide" translationId="6Haw4U2Z6TR" />
+            <slidelink slideid="_player.61weMNy1uHl.5e63scN1l3F" displaytext="Module 1 : Équipe de soutien scolaire" expand="false" type="slide" translationId="64llyKRPCCq" />
+            <slidelink slideid="_player.61weMNy1uHl.6WumAGpTzx5" displaytext="Module 1 : Comprendre une journée scolaire" expand="false" type="slide" translationId="6X39JV3kbMF" />
+            <slidelink slideid="_player.61weMNy1uHl.5Vd9BIuti48" displaytext="Module 1 : Emploi du temps" expand="false" type="slide" translationId="6MbaNAAs8Nv" />
+            <slidelink slideid="_player.61weMNy1uHl.6TCewMZQlVz" displaytext="Module 1 : Évaluation des connaissances" expand="false" type="slide" translationId="5Y3SlxlEVp1" />
+            <slidelink slideid="_player.61weMNy1uHl.6CaDEIuP5ty" displaytext="Module 1 : Conclusion" expand="false" type="slide" translationId="6mwvyH5KWcv" />
+            <slidelink slideid="_player.61weMNy1uHl.5cwudMZCLsc" displaytext="Module 2" expand="false" type="slide" translationId="6T4taHSEu6S" />
+            <slidelink slideid="_player.61weMNy1uHl.5dBa4Jw6LxU" displaytext="Module 2 : Introduction" expand="false" type="slide" translationId="6mVn59bdKII" />
+            <slidelink slideid="_player.61weMNy1uHl.6j1PArjVD7S" displaytext="Module 2 : Situations d&amp;apos;urgence" expand="false" type="slide" translationId="5jERf8Zrram" />
+            <slidelink slideid="_player.61weMNy1uHl.6XSFIu0EgZj" displaytext="Module 2 : Votre rôle en cas d&amp;apos;urgence" expand="false" type="slide" translationId="5kg5FbuC0iY" />
+            <slidelink slideid="_player.61weMNy1uHl.6eBYAeipBZF" displaytext="Module 2 : Évaluation des connaissances" expand="false" type="slide" translationId="5cjPRBZgS0e" />
+            <slidelink slideid="_player.61weMNy1uHl.68jmtW47JEe" displaytext="Module 2 : Conclusion" expand="false" type="slide" translationId="5zA8Jvs4Q9k" />
+            <slidelink slideid="_player.61weMNy1uHl.6hOJ5DQ5O2k" displaytext="Module 3" expand="false" type="slide" translationId="5q4uEUneDJx" />
+            <slidelink slideid="_player.61weMNy1uHl.6fACnHjrTpa" displaytext="Module 3 : Introduction" expand="false" type="slide" translationId="5alN3jhXrbr" />
+            <slidelink slideid="_player.61weMNy1uHl.659ILaUMuIG" displaytext="Module 3. Donner le ton" expand="false" type="slide" translationId="5lieY0jMtUM" />
+            <slidelink slideid="_player.61weMNy1uHl.5rf1W08BWhN" displaytext="Module 3 : Découvrir la salle de classe" expand="false" type="slide" translationId="6hvNR4cxSEB" />
+            <slidelink slideid="_player.61weMNy1uHl.5op8PHmQQL6" displaytext="Module 3. Gestion de la classe" expand="false" type="slide" translationId="6Kn3PU2wzHB" />
+            <slidelink slideid="_player.61weMNy1uHl.6e8xrH4EL1E" displaytext="Module 3 : Structure de la leçon" expand="false" type="slide" translationId="64uHZWGTDJJ" />
+            <slidelink slideid="_player.61weMNy1uHl.5kkfUUQVKGc" displaytext="Module 3 : Votre salle de classe" expand="false" type="slide" translationId="6ixEKkKxTqh" />
+            <slidelink slideid="_player.61weMNy1uHl.6SdRZAI3va4" displaytext="Module 3 : Stratégies de travail en groupe" expand="false" type="slide" translationId="60UuycCvbDx" />
+            <slidelink slideid="_player.61weMNy1uHl.6CdyH8DPE5t" displaytext="Module 3 : Renforcement positif" expand="false" type="slide" translationId="6KFPilO0vqd" />
+            <slidelink slideid="_player.61weMNy1uHl.5gpI1HBTBY9" displaytext="Module 3 : Gérer les problèmes de comportement mineurs" expand="false" type="slide" translationId="5gdEgLyKwWb" />
+            <slidelink slideid="_player.61weMNy1uHl.6QGI3kF6Np3" displaytext="Module 3 : Procédures disciplinaires" expand="false" type="slide" translationId="6lLJM8qZwpy" />
+            <slidelink slideid="_player.61weMNy1uHl.5touNk0egX5" displaytext="Module 3 : Évaluation des connaissances" expand="false" type="slide" translationId="6LSlbuQxoQB" />
+            <slidelink slideid="_player.61weMNy1uHl.5zbeMN1WP1H" displaytext="Module 3 : Conclusion" expand="false" type="slide" translationId="6Pu91iKf8Jm" />
+            <slidelink slideid="_player.61weMNy1uHl.6HjVU8p89s3" displaytext="Module 4" expand="false" type="slide" translationId="6JzA1o0XcGE" />
+            <slidelink slideid="_player.61weMNy1uHl.69r5QwZxbYo" displaytext="Module 4 : Introduction" expand="false" type="slide" translationId="6D8SxtjxmT5" />
+            <slidelink slideid="_player.61weMNy1uHl.6MX8HIDsfFl" displaytext="Module 4 : Comprendre l’évaluation des élèves" expand="false" type="slide" translationId="6OFi7iIBPON" />
+            <slidelink slideid="_player.61weMNy1uHl.69NPargSt11" displaytext="Module 4 : Objectifs d&amp;apos;apprentissage et retours d&amp;apos;expérience" expand="false" type="slide" translationId="6PnIWSq21C4" />
+            <slidelink slideid="_player.61weMNy1uHl.5VCCCAnb5Fb" displaytext="Module 4 : Calendrier scolaire" expand="false" type="slide" translationId="5m7KFdjEvin" />
+            <slidelink slideid="_player.61weMNy1uHl.5nyMubVF8Zq" displaytext="Module 4 : Programme scolaire" expand="false" type="slide" translationId="62VgR1OaJBs" />
+            <slidelink slideid="_player.61weMNy1uHl.6i3onLpOu9a" displaytext="Module 4 : Informations sur les élèves et carnet de notes" expand="false" type="slide" translationId="5ms6dJpdVu4" />
+            <slidelink slideid="_player.61weMNy1uHl.6NhWU8pDmM1" displaytext="Module 4 : Évaluations standardisées et progression" expand="false" type="slide" translationId="5c0U8W9bsIP" />
+            <slidelink slideid="_player.61weMNy1uHl.5bx4gBBoHZf" displaytext="Module 4 : Outils technologiques courants" expand="false" type="slide" translationId="5Uv9sHGXaXG" />
+            <slidelink slideid="_player.61weMNy1uHl.6gUv5oXHwVX" displaytext="Module 4 : Observations" expand="false" type="slide" translationId="6Tg5x6ZWWlZ" />
+            <slidelink slideid="_player.61weMNy1uHl.6HyjzQUsIj0" displaytext="Module 4 : Autres responsabilités" expand="false" type="slide" translationId="5y2yn9PRySO" />
+            <slidelink slideid="_player.61weMNy1uHl.63Tym27phMR" displaytext="Module 4 : Évaluation des connaissances" expand="false" type="slide" translationId="5vAVwxuR6we" />
+            <slidelink slideid="_player.61weMNy1uHl.623MyJdIQtj" displaytext="Module 4 : Conclusion" expand="false" type="slide" translationId="6SsvRdiXWGi" />
+            <slidelink slideid="_player.61weMNy1uHl.5gddGqbHk3P" displaytext="Module 5" expand="false" type="slide" translationId="5xvJxwmzepf" />
+            <slidelink slideid="_player.61weMNy1uHl.6psC2RoR2Zr" displaytext="Module 5 : Introduction" expand="false" type="slide" translationId="5rTQ9pOYMry" />
+            <slidelink slideid="_player.61weMNy1uHl.6AKfkGYFW14" displaytext="Module 5 : Avant l&amp;apos;arrivée des élèves" expand="false" type="slide" translationId="5qce0LdIJpq" />
+            <slidelink slideid="_player.61weMNy1uHl.6ddA3xgkTKT" displaytext="Module 5 : Premier jour d’école" expand="false" type="slide" translationId="6qHbh7YT3AA" />
+            <slidelink slideid="_player.61weMNy1uHl.62St2qJo5Sq" displaytext="Module 5 : Première semaine" expand="false" type="slide" translationId="5jvcOk2SWSJ" />
+            <slidelink slideid="_player.61weMNy1uHl.5nvCzEWha8c" displaytext="Module 5 : Erreurs courantes" expand="false" type="slide" translationId="67HhIjdMu5B" />
+            <slidelink slideid="_player.61weMNy1uHl.6BeY0K2ayjX" displaytext="Module 5 : Évaluation des connaissances" expand="false" type="slide" translationId="5VhtIbvk2KF" />
+            <slidelink slideid="_player.61weMNy1uHl.5iJIISyHTUT" displaytext="Module 5 : Conclusion" expand="false" type="slide" translationId="6F2SQJys3cG" />
+            <slidelink slideid="_player.61weMNy1uHl.6H9KEWmYeWN" displaytext="Félicitations" expand="false" type="slide" translationId="6ndi5Li0wtb" />
+          </links>
+        </slidelink>
+        <slidelink slideid="_player.6hq7SLMOcRW" displaytext="Évaluation des connaissances du module 1" expand="true" type="slide" translationId="6jZqSj5poVY">
+          <links>
+            <slidelink slideid="_player.6hq7SLMOcRW.5ayVC1SBcKQ" displaytext="Q.1" expand="false" type="slide" translationId="5YcIkEnjSFf" />
+            <slidelink slideid="_player.6hq7SLMOcRW.5iO9Jw2xzMN" displaytext="Q.2" expand="false" type="slide" translationId="6hP5DJxdVlL" />
+            <slidelink slideid="_player.6hq7SLMOcRW.6K1eJ5vlS0A" displaytext="Q.3" expand="false" type="slide" translationId="60AIIV9Yuhj" />
+            <slidelink slideid="_player.6hq7SLMOcRW.60jFNyUNkxX" displaytext="Q.4" expand="false" type="slide" translationId="6iQ8i8IQhU7" />
+            <slidelink slideid="_player.6hq7SLMOcRW.5qNrm4C65yx" displaytext="Q.5" expand="false" type="slide" translationId="6ZwtvQNzMqx" />
+            <slidelink slideid="_player.6hq7SLMOcRW.5YMlyn3zxUk" displaytext="Q.6" expand="false" type="slide" translationId="6Y9pq0lE4gv" />
+            <slidelink slideid="_player.6hq7SLMOcRW.5lNK60rz7Sk" displaytext="Q.7" expand="false" type="slide" translationId="6WPJCnaA1Hb" />
+            <slidelink slideid="_player.6hq7SLMOcRW.6AHRXFTTL1h" displaytext="Q.8" expand="false" type="slide" translationId="643iRpvHa8u" />
+            <slidelink slideid="_player.6hq7SLMOcRW.5X1JtCyMFpF" displaytext="Q.9" expand="false" type="slide" translationId="5x60ujByjHL" />
+            <slidelink slideid="_player.6hq7SLMOcRW.5vElu6U3WLc" displaytext="Q.10" expand="false" type="slide" translationId="603uttfo4oS" />
+          </links>
+        </slidelink>
+        <slidelink slideid="_player.6AMQ3UPYUsM" displaytext="Évaluation des connaissances du module 2" expand="true" type="slide" translationId="5Y45nQxoLKl">
+          <links>
+            <slidelink slideid="_player.6AMQ3UPYUsM.5yAA6m3zZ7c" displaytext="Q.2.1" expand="false" type="slide" translationId="6bPDUX3IsZi" />
+            <slidelink slideid="_player.6AMQ3UPYUsM.5oHCXSBNt0Y" displaytext="Q.2.2" expand="false" type="slide" translationId="6FtJBBjLlNT" />
+            <slidelink slideid="_player.6AMQ3UPYUsM.6NpvEsLWd3X" displaytext="Q2.3" expand="false" type="slide" translationId="5lWMYs1WiTE" />
+            <slidelink slideid="_player.6AMQ3UPYUsM.6ISZ0W8MQAo" displaytext="Q2.4" expand="false" type="slide" translationId="6BYTCbridIE" />
+            <slidelink slideid="_player.6AMQ3UPYUsM.5wYbx6qML9q" displaytext="Q2.5" expand="false" type="slide" translationId="5aS9Qeseyq8" />
+          </links>
+        </slidelink>
+        <slidelink slideid="_player.6Bz3RRT1mw8" displaytext="Évaluation des connaissances du module 3" expand="true" type="slide" translationId="6GMUu5D27py">
+          <links>
+            <slidelink slideid="_player.6Bz3RRT1mw8.6k4lF4Y8tMA" displaytext="Q.3" expand="false" type="slide" translationId="63t3uLL5iU5" />
+            <slidelink slideid="_player.6Bz3RRT1mw8.6Ao0ElT3Zlu" displaytext="Q3.1" expand="false" type="slide" translationId="6nxBvLGmw8R" />
+            <slidelink slideid="_player.6Bz3RRT1mw8.6WHVrBPwZD9" displaytext="Q3.2" expand="false" type="slide" translationId="6Q5R0IhK6qo" />
+            <slidelink slideid="_player.6Bz3RRT1mw8.5hoOsuK8DCh" displaytext="Q3.3" expand="false" type="slide" translationId="5dXO2NcAebl" />
+            <slidelink slideid="_player.6Bz3RRT1mw8.68ZZGSbJcuJ" displaytext="Q3.4" expand="false" type="slide" translationId="61LVWS8jpJt" />
+            <slidelink slideid="_player.6Bz3RRT1mw8.5bs5jTMSse7" displaytext="Q3.5" expand="false" type="slide" translationId="6kn0dD8jNaQ" />
+            <slidelink slideid="_player.6Bz3RRT1mw8.6F39LWFaNkE" displaytext="Q3.6" expand="false" type="slide" translationId="5c2mVeyAeBu" />
+            <slidelink slideid="_player.6Bz3RRT1mw8.6Y41Pk1TuLJ" displaytext="Q3.7" expand="false" type="slide" translationId="6c7jtdc7N7o" />
+            <slidelink slideid="_player.6Bz3RRT1mw8.5dEmCqnWshQ" displaytext="Q3.8" expand="false" type="slide" translationId="6hDZb20XgiY" />
+            <slidelink slideid="_player.6Bz3RRT1mw8.6oIp8epWBZj" displaytext="Q3.9" expand="false" type="slide" translationId="6TrCI1597f4" />
+            <slidelink slideid="_player.6Bz3RRT1mw8.62RI4hK9uom" displaytext="Q3.10" expand="false" type="slide" translationId="5z5zLTGHTjv" />
+          </links>
+        </slidelink>
+        <slidelink slideid="_player.6FuW3sDbF92" displaytext="Évaluation des connaissances du module 4" expand="true" type="slide" translationId="5ldfZdfTUvd">
+          <links>
+            <slidelink slideid="_player.6FuW3sDbF92.6B2nBRci9g6" displaytext="Q4.1" expand="false" type="slide" translationId="5i2HbqX8pFP" />
+            <slidelink slideid="_player.6FuW3sDbF92.6SOdVXwYel2" displaytext="Q4.2" expand="false" type="slide" translationId="6IMrgNPJwGg" />
+            <slidelink slideid="_player.6FuW3sDbF92.5VmKWCOp7FK" displaytext="Q.4.3" expand="false" type="slide" translationId="5wGLx29tv7u" />
+            <slidelink slideid="_player.6FuW3sDbF92.6DXkrEhs27A" displaytext="Q4.4" expand="false" type="slide" translationId="6Vf3Hf8ak3b" />
+            <slidelink slideid="_player.6FuW3sDbF92.5liWg0biYbv" displaytext="Q4.5" expand="false" type="slide" translationId="6UuzjZCLHPU" />
+            <slidelink slideid="_player.6FuW3sDbF92.6IaO4dT7dR4" displaytext="Q4.6" expand="false" type="slide" translationId="5pp9Jux3NHX" />
+            <slidelink slideid="_player.6FuW3sDbF92.5bEKwVnavGU" displaytext="Q4.7" expand="false" type="slide" translationId="6E3ZWzyUjSP" />
+            <slidelink slideid="_player.6FuW3sDbF92.5cM9yPF42U5" displaytext="Q4.8" expand="false" type="slide" translationId="6GHoc0WNgV5" />
+            <slidelink slideid="_player.6FuW3sDbF92.6Kq5NY769J6" displaytext="Q4.9" expand="false" type="slide" translationId="6pd512zLcFH" />
+            <slidelink slideid="_player.6FuW3sDbF92.6lNqo1N2fRf" displaytext="Q4.10" expand="false" type="slide" translationId="6Dyu6b0VHPA" />
+          </links>
+        </slidelink>
+        <slidelink slideid="_player.5piCZE2YSqa" displaytext="Évaluation des connaissances du module 5" expand="true" type="slide" translationId="6PwBJbKeXBs">
+          <links>
+            <slidelink slideid="_player.5piCZE2YSqa.6hsaYGNDH57" displaytext="Q5.1" expand="false" type="slide" translationId="6Avk9yhe0U7" />
+            <slidelink slideid="_player.5piCZE2YSqa.5evEk2NtgCz" displaytext="Q5.2" expand="false" type="slide" translationId="5nWsdvJV2aZ" />
+            <slidelink slideid="_player.5piCZE2YSqa.6XYdvF4jNnI" displaytext="Q5.3" expand="false" type="slide" translationId="6HjFu6MdU6v" />
+            <slidelink slideid="_player.5piCZE2YSqa.6CfJQCYtCv0" displaytext="Q5.4" expand="false" type="slide" translationId="68k7pgX1jWg" />
+            <slidelink slideid="_player.5piCZE2YSqa.6OUVAPGCQdO" displaytext="Q5.5" expand="false" type="slide" translationId="6Ysr8z4I8mD" />
+            <slidelink slideid="_player.5piCZE2YSqa.5tHfx2CyxZ3" displaytext="Q5.6" expand="false" type="slide" translationId="5aOKQQ5McNu" />
+            <slidelink slideid="_player.5piCZE2YSqa.5YjyEkjL7kR" displaytext="Q5.7" expand="false" type="slide" translationId="67nJGOMhpNn" />
+          </links>
+        </slidelink>
+      </links>
+    </outline>
+  </nav_data>
+  <resource_data description="&lt;p align='left'&gt;&lt;font face='Lato' style='font-size: 11px;' size='11' color='#BABBBA'&gt;Voici quelques liens et documents utiles :&lt;/font&gt;&lt;/p&gt;" />
+  <controlStrings>
+    <strings>
+      <string id="title" value="Cours pour enseignants invités" />
+      <string id="logoAltText" value="" />
+    </strings>
+  </controlStrings>
+  <glossary_data />
+  <transcript_data />
+</bwLanguageFrame>
